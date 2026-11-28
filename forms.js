@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', function () {
           var successBox = document.createElement('p');
           successBox.className = 'form-success';
           successBox.textContent = message;
+          if (!isNewsletter && window.lcmLead) window.lcmLead();
           form.replaceWith(successBox);
         } else {
           throw new Error('Formspree error');
