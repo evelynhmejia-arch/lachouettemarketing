@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page introuvable | La Chouette Marketing</title>
+<script>
+var anciennes = {"identite-visuelle-logo-charte-graphique": "identite-de-marque.html", "publicite-numerique-meta-linkedin-google": "visibilite-reseaux-sociaux.html", "site-web-refonte-maintenance": "services.html"};
+var nom = location.pathname.replace(/\/+$/, "").split("/").pop().replace(/\.html$/, "");
+if (location.pathname.indexOf("/nos-services-general/") === 0 && anciennes.hasOwnProperty(nom)) {
+  location.replace("/" + anciennes[nom]);
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Rasa:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<section style="text-align:center;">
+  <div class="container" style="max-width:640px;">
+    <h1>Page introuvable</h1>
+    <p>Cette adresse n'existe pas ou a changé.</p>
+    <p><a href="/" class="btn btn-gold">Retour à l'accueil</a></p>
+    <p><a href="/services.html">Voir nos services</a> · <a href="/contact.html">Nous joindre</a></p>
+  </div>
+</section>
+</body>
+</html>
