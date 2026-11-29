@@ -36,7 +36,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lachouettemarketing.ca/ia-marketing.html</loc>
+    <loc>https://lachouettemarketing.ca/accompagnement-marketing.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,4 +86,19 @@
     <priority>0.5</priority>
   </url>
   <url><loc>https://lachouettemarketing.ca/politique-confidentialite.html</loc></url>
+  <url>
+    <loc>https://lachouettemarketing.ca/creation-site-web.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lachouettemarketing.ca/referencement-local.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lachouettemarketing.ca/publicite-facebook-google.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
